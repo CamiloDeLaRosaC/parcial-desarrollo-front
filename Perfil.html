@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <title>Mi Perfil - JobFinder</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta name="description" content="Gestiona tu perfil profesional y preferencias de empleo."/>
+  <link rel="stylesheet" href="Styles.css"/>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+  <meta name="theme-color" content="#0f172a">
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+<header>
+  <div class="header-inner" role="navigation" aria-label="Principal">
+    <div class="brand"><a href="index.html">JobFinder</a></div>
+    <nav>
+      <ul>
+        <li><a href="ofertas.html">Ofertas</a></li>
+        <li><a href="empresas.html">Empresas</a></li>
+        <li><a href="perfil.html" aria-current="page">Mi Perfil</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <form class="search-inline" role="search">
+      <label class="visually-hidden" for="qp">Buscar</label>
+      <input id="qp" type="search" placeholder="Buscar..."/>
+      <button type="submit">Buscar</button>
+    </form>
+  </div>
+</header>
+<main id="main">
+  <h1>Mi Perfil</h1>
+  <p style="margin:.5rem 0 1.5rem;">Gestiona tu información profesional para mejorar tus coincidencias.</p>
+  <section class="profile-card" aria-labelledby="datos-personales">
+    <h2 id="datos-personales">Datos personales</h2>
+    <form class="form-grid" aria-label="Formulario de perfil">
+      <div>
+        <label for="nombre">Nombre completo</label>
+        <input id="nombre" name="nombre" type="text" required/>
+      </div>
+      <div>
+        <label for="email">Correo</label>
+        <input id="email" name="email" type="email" required/>
+      </div>
+      <div>
+        <label for="ubicacion">Ubicación</label>
+        <input id="ubicacion" name="ubicacion" type="text" placeholder="Ciudad, País"/>
+      </div>
+      <div>
+        <label for="nivel">Nivel</label>
+        <select id="nivel" name="nivel">
+          <option value="">Selecciona</option>
+          <option>Junior</option>
+          <option>Mid</option>
+          <option>Senior</option>
+          <option>Lead</option>
+        </select>
+      </div>
+      <div class="full">
+        <label for="skills">Habilidades (coma separadas)</label>
+        <input id="skills" name="skills" type="text" placeholder="React, Node.js, UX..."/>
+      </div>
+      <div class="full">
+        <label for="bio">Resumen profesional</label>
+        <textarea id="bio" name="bio" placeholder="Describe tu experiencia y logros..."></textarea>
+      </div>
+      <div class="full form-actions">
+        <button type="submit" class="btn">Guardar cambios</button>
+        <button type="reset" class="btn" style="background:#64748b;">Restablecer</button>
+      </div>
+    </form>
+  </section>
+  <section class="profile-card" aria-labelledby="preferencias">
+    <h2 id="preferencias">Preferencias de empleo</h2>
+    <form class="form-grid">
+      <div>
+        <label for="modalidad">Modalidad preferida</label>
+        <select id="modalidad" name="modalidad">
+          <option>Indiferente</option>
+          <option>Remoto</option>
+          <option>Presencial</option>
+          <option>Híbrido</option>
+        </select>
+      </div>
+      <div>
+        <label for="salario">Salario deseado (€)</label>
+        <input id="salario" type="number" min="0" step="1000" placeholder="35000"/>
+      </div>
+      <div class="full">
+        <label for="notas">Notas adicionales</label>
+        <textarea id="notas" placeholder="Información que te interese añadir..."></textarea>
+      </div>
+      <div class="full form-actions">
+        <button type="submit" class="btn">Actualizar preferencias</button>
+      </div>
+    </form>
+  </section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div>
+      <p><strong style="color:#fff;">JobFinder</strong> conecta talento con oportunidades.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h3>Navegación</h3>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="ofertas.html">Ofertas</a></li>
+          <li><a href="empresas.html">Empresas</a></li>
+          <li><a href="perfil.html" aria-current="page">Mi Perfil</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Información</h3>
+        <ul>
+          <li><a href="#">Ayuda</a></li>
+          <li><a href="#">Privacidad</a></li>
+          <li><a href="#">Términos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Síguenos</h3>
+        <ul>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2025 JobFinder</div>
+</footer>
+</body>
+</html>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2025 JobFinder</div>
+</footer>
+</body>
+</html>
+

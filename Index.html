@@ -1,0 +1,162 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <title>JobFinder - Encuentra tu próximo empleo</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <meta name="description" content="JobFinder conecta talento con oportunidades: ofertas de empleo, empresas destacadas y perfil profesional."/>
+  <link rel="stylesheet" href="Styles.css"/>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+  <meta name="theme-color" content="#0f172a">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+<header>
+  <div class="header-inner" role="navigation" aria-label="Principal">
+    <div class="brand"><a href="index.html">JobFinder</a></div>
+    <nav>
+      <ul>
+        <li><a href="ofertas.html">Ofertas</a></li>
+        <li><a href="empresas.html">Empresas</a></li>
+        <li><a href="perfil.html">Mi Perfil</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+    <form class="search-inline" role="search" aria-label="Búsqueda rápida">
+      <label class="visually-hidden" for="qhome">Buscar</label>
+      <input id="qhome" type="search" placeholder="Puesto, palabra clave..." autocomplete="off"/>
+      <button type="submit">Buscar</button>
+    </form>
+  </div>
+</header>
+<main id="contenido">
+  <section class="hero" aria-labelledby="hero-title">
+    <div>
+      <h1 id="hero-title">Impulsa tu carrera hoy</h1>
+      <p>Explora miles de oportunidades en tecnología, diseño, marketing y más. Encuentra empresas que valoran tu talento.</p>
+    </div>
+    <div>
+      <form aria-label="Buscador principal">
+        <label class="visually-hidden" for="titulokey">Título o palabra clave</label>
+        <input id="titulokey" type="search" placeholder="Frontend, UX, DevOps..." />
+        <label class="visually-hidden" for="ubihome">Ubicación</label>
+        <input id="ubihome" type="search" placeholder="Ciudad o remoto" />
+        <select aria-label="Modalidad">
+          <option value="" disabled selected>Modalidad</option>
+          <option>Remoto</option>
+          <option>Presencial</option>
+          <option>Híbrido</option>
+        </select>
+        <button type="submit">Buscar empleos</button>
+      </form>
+    </div>
+  </section>
+  <section aria-labelledby="ultimas-ofertas">
+    <div class="section-head">
+      <h2 id="ultimas-ofertas">Últimas ofertas destacadas</h2>
+      <a class="btn" href="ofertas.html">Ver todas</a>
+    </div>
+    <div class="jobs-grid">
+      <article class="card">
+        <h3>Desarrollador Frontend Senior</h3>
+        <div class="meta"><span>Madrid</span><span>Híbrido</span><span>Publicado: 12/07/2025</span></div>
+        <div class="badges"><span>React</span><span>TypeScript</span><span>Indefinido</span></div>
+        <p>35.000€ – 45.000€</p>
+        <a class="apply-btn" href="ofertas.html">Ver oferta</a>
+      </article>
+      <article class="card">
+        <h3>UX/UI Designer</h3>
+        <div class="meta"><span>Barcelona</span><span>Presencial</span><span>10/07/2025</span></div>
+        <div class="badges"><span>Figma</span><span>Indefinido</span></div>
+        <p>28.000€ – 35.000€</p>
+        <a class="apply-btn" href="ofertas.html">Ver oferta</a>
+      </article>
+      <article class="card">
+        <h3>DevOps Engineer</h3>
+        <div class="meta"><span>Remoto</span><span>08/07/2025</span></div>
+        <div class="badges"><span>AWS</span><span>Docker</span><span>Kubernetes</span></div>
+        <p>50.000€ – 65.000€</p>
+        <a class="apply-btn" href="ofertas.html">Ver oferta</a>
+      </article>
+    </div>
+  </section>
+  <section aria-labelledby="empresas-destacadas">
+    <div class="section-head">
+      <h2 id="empresas-destacadas">Empresas destacadas</h2>
+      <a class="btn" href="empresas.html">Explorar empresas</a>
+    </div>
+    <div class="companies-grid">
+      <div class="card" aria-label="TechSolutions">
+        <h3>TechSolutions</h3>
+        <p class="meta"><span>120 ofertas</span></p>
+        <a class="apply-btn" href="empresas.html">Ver</a>
+      </div>
+      <div class="card">
+        <h3>Creative Studios</h3>
+        <p class="meta"><span>48 ofertas</span></p>
+        <a class="apply-btn" href="empresas.html">Ver</a>
+      </div>
+      <div class="card">
+        <h3>CloudSystem</h3>
+        <p class="meta"><span>30 ofertas</span></p>
+        <a class="apply-btn" href="empresas.html">Ver</a>
+      </div>
+      <div class="card">
+        <h3>Innovate Inc.</h3>
+        <p class="meta"><span>22 ofertas</span></p>
+        <a class="apply-btn" href="empresas.html">Ver</a>
+      </div>
+    </div>
+  </section>
+  <section aria-labelledby="cta-explora">
+    <div class="cta-panel">
+      <h2 id="cta-explora">¿Buscas talento para tu empresa?</h2>
+      <p>Publica tus vacantes y llega a miles de profesionales cualificados.</p>
+      <a class="btn" href="contacto.html">Contáctanos</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h2 style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">Información del sitio</h2>
+      <p><strong style="color:#fff;">JobFinder</strong> conecta talento con oportunidades desde 2019.</p>
+    </div>
+    <div class="footer-cols" aria-label="Enlaces del sitio">
+      <div>
+        <h3>Navegación</h3>
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="ofertas.html">Ofertas</a></li>
+          <li><a href="empresas.html">Empresas</a></li>
+          <li><a href="perfil.html">Mi Perfil</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Información</h3>
+        <ul>
+          <li><a href="#">Acerca de</a></li>
+          <li><a href="#">Ayuda</a></li>
+          <li><a href="#">Privacidad</a></li>
+          <li><a href="#">Términos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Síguenos</h3>
+        <ul>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2025 JobFinder. Todos los derechos reservados.
+  </div>
+</footer>
+</body>
+</html>
